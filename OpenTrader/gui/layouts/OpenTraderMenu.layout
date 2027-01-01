@@ -1,0 +1,529 @@
+FrameWidgetClass OT_MenuRoot {
+ visible 1
+ color 0 0 0 0
+ position 0 0
+ size 1320 940
+ halign center_ref
+ valign center_ref
+ hexactpos 0
+ vexactpos 0
+ hexactsize 1
+ vexactsize 1
+ {
+  ImageWidgetClass ot_bg_image {
+   visible 1
+   ignorepointer 1
+   position 0 0
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   imageTexture "OpenTrader/gui/textures/ot_menu_bg.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  TextWidgetClass ot_title_text {
+   position 28 18
+   size 700 44
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Normal
+   text "OpenTrader"
+   font "gui/fonts/Metron48"
+   "exact text" 1
+   "exact text size" 30
+   "text valign" center
+  }
+  CheckBoxWidgetClass ot_chk_sellables {
+   position 24 22
+   size 340 32
+   halign right_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_SHOW_SELLABLES"
+   font "gui/fonts/sdf_MetronLight24"
+  }
+  ImageWidgetClass ot_cat_bg {
+   ignorepointer 1
+   position 20 88
+   size 400 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_btn_neutral.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  ButtonWidgetClass ot_btn_cat_prev {
+   position 20 88
+   size 44 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Empty
+   text "<"
+   font "gui/fonts/Metron22"
+  }
+  TextWidgetClass ot_txt_category {
+   ignorepointer 1
+   color 0.92 0.96 0.98 1
+   position 66 88
+   size 308 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_ALL_CATEGORIES"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 20
+   "text halign" center
+   "text valign" center
+  }
+  ButtonWidgetClass ot_btn_cat_next {
+   position 376 88
+   size 44 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Empty
+   text ">"
+   font "gui/fonts/Metron22"
+  }
+  ImageWidgetClass ot_img_search {
+   inheritalpha 0
+   ignorepointer 1
+   position 434 93
+   size 30 30
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_search_icon.paa"
+   mode blend
+   "src alpha" 1
+   "no wrap" 0
+   stretch 1
+  }
+  PanelWidgetClass ot_search_panel {
+   ignorepointer 1
+   color 0.03 0.04 0.055 0.9
+   position 470 88
+   size 330 40
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style editor_quad
+   {
+    EditBoxWidgetClass ot_edit_search {
+     size 0.95 0.86
+     halign center_ref
+     valign center_ref
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     font "gui/fonts/sdf_MetronLight24"
+    }
+   }
+  }
+  ImageWidgetClass ot_img_coin {
+   ignorepointer 1
+   position 816 93
+   size 30 30
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_coin_icon.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  TextWidgetClass ot_txt_balance_label {
+   position 852 88
+   size 110 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_BALANCE"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 20
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass ot_txt_balance_value {
+   color 0.36 0.94 0.58 1
+   position 966 88
+   size 334 40
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "0"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 21
+   "text halign" right
+   "text valign" center
+  }
+  ImageWidgetClass ot_list_bg {
+   ignorepointer 1
+   position 20 140
+   size 1280 510
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_panel_bg.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  ImageWidgetClass ot_list_header_bg {
+   ignorepointer 1
+   position 24 144
+   size 1272 34
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_btn_neutral.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  TextWidgetClass ot_hdr_item {
+   ignorepointer 1
+   color 0.42 0.92 0.64 1
+   position 46 144
+   size 810 34
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_ITEM"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 19
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass ot_hdr_buy {
+   ignorepointer 1
+   color 0.42 0.92 0.64 1
+   position 886 144
+   size 190 34
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_PRICE_BUY"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 19
+   "text halign" left
+   "text valign" center
+  }
+  TextWidgetClass ot_hdr_sell {
+   ignorepointer 1
+   color 0.42 0.92 0.64 1
+   position 1084 144
+   size 190 34
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_PRICE_SELL"
+   font "gui/fonts/Metron22"
+   "exact text" 1
+   "exact text size" 19
+   "text halign" left
+   "text valign" center
+  }
+  TextListboxWidgetClass ot_list_items {
+   clipchildren 0
+   color 0.94 0.96 0.98 0.95
+   position 46 184
+   size 1236 458
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Default
+   "title visible" 0
+   colums "#STR_OT_ITEM;68;#STR_OT_PRICE_BUY;16;#STR_OT_PRICE_SELL;16"
+   lines 1
+   "highlight row" 1
+   font "gui/fonts/Metron22"
+  }
+  ImageWidgetClass ot_details_bg {
+   ignorepointer 1
+   position 20 662
+   size 784 206
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_panel_bg.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  TextWidgetClass ot_txt_weight {
+   color 0.84 0.9 0.94 1
+   position 38 674
+   size 210 30
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 19
+   "text valign" center
+  }
+  TextWidgetClass ot_txt_quantity {
+   color 0.84 0.9 0.94 1
+   position 254 674
+   size 230 30
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 19
+   "text valign" center
+  }
+  TextWidgetClass ot_txt_owned {
+   color 0.42 0.88 0.62 1
+   position 490 674
+   size 296 30
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 19
+   "text halign" right
+   "text valign" center
+  }
+  TextWidgetClass ot_txt_mode {
+   color 0.96 0.78 0.36 1
+   position 38 706
+   size 748 24
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 17
+   "text valign" center
+  }
+  MultilineTextWidgetClass ot_txt_desc {
+   clipchildren 0
+   color 0.88 0.92 0.95 0.94
+   position 38 734
+   size 748 122
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text ""
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 19
+   "size to text h" 0
+   "size to text v" 0
+   wrap 1
+   "condense whitespace" 1
+  }
+  ImageWidgetClass ot_preview_bg_img {
+   ignorepointer 1
+   position 818 662
+   size 482 206
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_preview_bg.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  FrameWidgetClass ot_preview_frame {
+   visible 1
+   position 820 664
+   size 478 202
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   {
+    ItemPreviewWidgetClass ot_preview_widget {
+     visible 1
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+  TextWidgetClass ot_txt_hint {
+   color 0.62 0.7 0.76 0.82
+   position 200 882
+   size 610 38
+   halign left_ref
+   valign top_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   text "#STR_OT_HINT_CONTROLS"
+   font "gui/fonts/sdf_MetronLight24"
+   "exact text" 1
+   "exact text size" 16
+   "text halign" center
+   "text valign" center
+  }
+  ImageWidgetClass ot_btn_close_bg {
+   ignorepointer 1
+   position 20 14
+   size 174 44
+   halign left_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_btn_neutral.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  ButtonWidgetClass ot_btn_close {
+   position 20 14
+   size 174 44
+   halign left_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Empty
+   text "#STR_OT_CLOSE"
+   font "gui/fonts/Metron22"
+  }
+  ImageWidgetClass ot_btn_buy_bg {
+   ignorepointer 1
+   position 268 14
+   size 236 44
+   halign right_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_btn_buy.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  ButtonWidgetClass ot_btn_buy {
+   position 268 14
+   size 236 44
+   halign right_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Empty
+   text "#STR_OT_BUY"
+   font "gui/fonts/Metron22"
+  }
+  ImageWidgetClass ot_btn_sell_bg {
+   ignorepointer 1
+   position 20 14
+   size 236 44
+   halign right_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   imageTexture "OpenTrader/gui/textures/ot_btn_sell.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+  }
+  ButtonWidgetClass ot_btn_sell {
+   position 20 14
+   size 236 44
+   halign right_ref
+   valign bottom_ref
+   hexactpos 1
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+   style Empty
+   text "#STR_OT_SELL"
+   font "gui/fonts/Metron22"
+  }
+ }
+}

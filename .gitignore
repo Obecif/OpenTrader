@@ -1,0 +1,15 @@
+# Build and signing artifacts
+*.pbo
+*.bisign
+*.biprivatekey
+*.log
+@OpenTrader/
+# Local server data
+storage_*/
+profiles/
+TraderAdmins.txt
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,28 @@
+FrameWidgetClass OT_NotificationsContainer {
+ visible 1
+ ignorepointer 1
+ position 18 140
+ size 330 480
+ halign right_ref
+ valign top_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ {
+  WrapSpacerWidgetClass ot_notif_spacer {
+   visible 1
+   ignorepointer 1
+   position 0 0
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   Padding 6
+   Margin 0
+   "Size To Content H" 0
+   "Size To Content V" 1
+  }
+ }
+}

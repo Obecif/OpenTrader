@@ -1,0 +1,73 @@
+FrameWidgetClass OT_SafeZoneHudRoot {
+ visible 0
+ ignorepointer 1
+ keepsafezone 0
+ position 24 22
+ size 300 44
+ halign right_ref
+ valign top_ref
+ hexactpos 1
+ vexactpos 1
+ hexactsize 1
+ vexactsize 1
+ {
+  ImageWidgetClass ot_sz_bg {
+   visible 1
+   ignorepointer 1
+   position 0 0
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   imageTexture "OpenTrader/gui/textures/ot_panel_bg.paa"
+   mode blend
+   "src alpha" 1
+   stretch 1
+   {
+    PanelWidgetClass ot_sz_accent {
+     visible 1
+     ignorepointer 1
+     color 0.22 0.78 0.48 1
+     position 0 0
+     size 4 1
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 0
+     style rover_sim_colorable
+    }
+    ImageWidgetClass ot_sz_icon {
+     visible 1
+     ignorepointer 1
+     position 12 8
+     size 28 28
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     imageTexture "OpenTrader/gui/textures/ot_sz_shield.paa"
+     mode blend
+     "src alpha" 1
+     stretch 1
+    }
+    TextWidgetClass ot_sz_label {
+     visible 1
+     ignorepointer 1
+     color 0.42 0.94 0.64 1
+     position 48 0
+     size 240 44
+     hexactpos 1
+     vexactpos 1
+     hexactsize 1
+     vexactsize 1
+     text "#STR_OT_SZ_HUD_ACTIVE"
+     font "gui/fonts/Metron22"
+     "exact text" 1
+     "exact text size" 18
+     "text valign" center
+    }
+   }
+  }
+ }
+}
